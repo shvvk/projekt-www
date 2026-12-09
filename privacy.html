@@ -1,1 +1,43 @@
-<script src="js/main.js"></script>
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Sklep internetowy - Polityka prywatności</title>
+        <meta name="description" content="Polityka prywatności i plików cookie">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <a class="logo" href="index.html">Drukarnia.pl</a>
+            <nav class="site-nav" aria-label="Nawigacja główna">
+                <a href="index.html">Strona główna</a>
+                <a href="oferta.html">Oferta</a>
+                <a href="kontakt.html">Kontakt</a>
+                <a href="page3.html">Blog</a>
+            </nav>
+        </header>
+        <main class="site-main">
+            <section class="content" aria-label="Polityka prywatności">
+                <h1 id="title">Polityka prywatności i plików cookie</h1>
+                <p>Strona powstała w ramach ćwiczenia na studiach.</p>
+                <h2>Niezbędne pliki cookie</h2>
+                <p>Plik <code>cc_cookie</code> zapamiętuje Twój wybór dotyczący zgody na cookies. Jest potrzebny do działania strony.</p>
+                <h2>Analityczne pliki cookie</h2>
+                <p>Za Twoją zgodą używamy Google Analytics (<code>_ga</code>, <code>_ga_*</code>) i Microsoft Clarity (<code>_clck</code>, <code>_clsk</code>) do mierzenia ruchu i sposobu korzystania ze strony. Bez zgody te skrypty się nie ładują.</p>
+                <h2>Zmiana zgody</h2>
+                <p>Zgodę możesz w każdej chwili zmienić lub wycofać:</p>
+                <button type="button" data-cc="show-preferencesModal">Ustawienia cookies</button>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <p>&copy; 2026 Sklep. Wszelkie prawa zastrzeżone.</p>
+            <button type="button" class="cc-settings-btn" data-cc="show-preferencesModal">Ustawienia cookies</button>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.umd.js"></script>
+        <script src="js/cookieconsent-config.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

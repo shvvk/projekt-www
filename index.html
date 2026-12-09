@@ -6,8 +6,8 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <!-- Google tag -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-9X4GP70LSD"></script>
-        <script>
+        <script type="text/plain" data-category="analytics" data-service="ga" async src="https://www.googletagmanager.com/gtag/js?id=G-9X4GP70LSD"></script>
+        <script type="text/plain" data-category="analytics" data-service="ga">
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -72,7 +72,8 @@
         <meta property="og:image:alt" content="Drewniane upominki z grawerem laserowym i wydruki 3D na jasnym blacie">
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/layout.css">
-        <script type="text/javascript">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css">
+        <script type="text/plain" data-category="analytics" data-service="clarity">
             (function(c,l,a,r,i,t,y){
                 c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
                 t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
@@ -141,20 +142,12 @@
         </main>
         <footer class="site-footer">
             <p>&copy; 2026 Sklep. Wszelkie prawa zastrzeżone.</p>
-            <p>
-                Optional analytics records page views and interactions
-                for this university exercise. It uses Google Analytics.
-                <a href="privacy.html">Read the analytics notice</a>.
-            </p>
-            <button type="button" id="analytics-accept">
-            Accept analytics
-            </button>
-            <button type="button" id="analytics-decline">
-            Decline or withdraw
-            </button>
-            <p id="analytics-status" role="status"></p>
+            <p>Analityka (Google Analytics, Microsoft Clarity) działa tylko po wyrażeniu zgody. <a href="privacy.html">Polityka prywatności</a>.</p>
             <span id="year"></span>
+            <button type="button" class="cc-settings-btn" data-cc="show-preferencesModal">Ustawienia cookies</button>
         </footer>
+        <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.umd.js"></script>
+        <script src="js/cookieconsent-config.js"></script>
         <script src="js/main.js"></script>
     </body>
 </html>

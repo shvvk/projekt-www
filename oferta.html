@@ -8,6 +8,7 @@
         <meta name="description" content="Sklep internetowy - oferta produktów">
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/layout.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css">
     </head>
     <body>
         <header class="site-header">
@@ -58,7 +59,10 @@
         </main>
         <footer class="site-footer">
             <p>&copy; 2026 Sklep. Wszelkie prawa zastrzeżone.</p>
+            <button type="button" class="cc-settings-btn" data-cc="show-preferencesModal">Ustawienia cookies</button>
         </footer>
+        <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.umd.js"></script>
+        <script src="js/cookieconsent-config.js"></script>
         <script src="js/main.js"></script>
     </body>
 </html>
